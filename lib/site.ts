@@ -4,6 +4,7 @@ export type Lang = "fa" | "en";
 
 export const site = {
   name: "Dorreh Taleghani – AI Consulting",
+  url: "https://dorreh-ai-consulting.vercel.app",
   // TODO: replace with real email and links
   email: "hello@example.com",
   linkedin: "https://www.linkedin.com/",
