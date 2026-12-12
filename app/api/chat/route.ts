@@ -5,6 +5,7 @@ export const runtime = "nodejs";
 export const maxDuration = 30;
 
 const MODEL = process.env.ANTHROPIC_MODEL || "claude-haiku-5-5";
+const FALLBACK_MODEL = process.env.ANTHROPIC_FALLBACK_MODEL || "claude-sonnet-5-5";
 const MAX_TURNS = 20;
 const MAX_CHARS = 800;
 
@@ -37,29 +38,35 @@ export async function POST(req: Request) {
   }
 
   const client = new Anthropic();
-  const stream = client.messages.stream({
-    model: MODEL,
-    max_tokens: 600,
-    system: systemPrompt,
-    messages,
-  });
 
-  const encoder = new TextEncoder();
-  const body = new ReadableStream({
-    start(controller) {
-      stream.on("text", (t) => controller.enqueue(encoder.encode(t)));
-      stream.on("end", () => controller.close());
-      stream.on("error", (err) => {
-        console.error("chat error", err);
-        controller.error(err);
+  // Haiku's safety filters sometimes stop a harmless reply partway (stop_reason "refusal"),
+  // e.g. on clinic/health questions. Haiku 5.5 has no server-side fallback, so on a refusal
+  // we ask a second model once. We wait for the full reply so a cut-off answer is never shown.
+  const models = [MODEL, FALLBACK_MODEL].filter((m, i, all) => all.indexOf(m) === i);
+  for (const model of models) {
+    try {
+      const response = await client.messages.create({
+        model,
+        max_tokens: 2000,
+        system: systemPrompt,
+        messages,
       });
-    },
-    cancel() {
-      stream.abort();
-    },
-  });
-
-  return new Response(body, {
-    headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-  });
+      if (response.stop_reason === "refusal") {
+        console.warn("chat refusal", model, response.stop_details?.category ?? null);
+        continue;
+      }
+      const text = response.content
+        .flatMap((b) => (b.type === "text" ? [b.text] : []))
+        .join("")
+        .trim();
+      if (!text) continue;
+      return new Response(text, {
+        headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
+      });
+    } catch (err) {
+      console.error("chat error", model, err);
+    }
+  }
+  // The page shows its own error message, in its language
+  return new Response("No answer", { status: 502 });
 }
