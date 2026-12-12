@@ -6,7 +6,7 @@ type Msg = { role: "user" | "assistant"; content: string };
 
 type ChatText = {
   welcome: string; suggestions: string[]; name: string; status: string; placeholder: string;
-  send: string; note: string; open: string; close: string; error: string;
+  send: string; note: string; open: string; close: string; error: string; notReady: string;
 };
 
 export default function ChatWidget({ t }: { t: ChatText }) {
@@ -33,6 +33,10 @@ export default function ChatWidget({ t }: { t: ChatText }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: next }),
       });
+      if (res.status === 503) {
+        setMsgs([...next, { role: "assistant", content: t.notReady }]);
+        return;
+      }
       if (!res.ok || !res.body) throw new Error(await res.text());
       const reader = res.body.getReader();
       const dec = new TextDecoder();

@@ -175,7 +175,7 @@ p { margin: 0 0 .75em; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .links { gap: 14px; font-size: 14px; }
-  .brand .en { display: none; }
+  .brand .brand-text { display: none; }
   .hero { padding: 56px 0 64px; }
   .section { padding: 56px 0; }
   .grid4, .grid2, .steps { grid-template-columns: 1fr; }

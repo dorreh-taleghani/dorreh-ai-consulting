@@ -17,7 +17,7 @@ export default function HomePage({ t }: { t: Content }) {
         <div className="wrap nav-inner">
           <a href="#top" className="brand">
             <Logo />
-            <span className="en">AI Consulting – Dorreh Taleghani</span>
+            <span className="brand-text">{t.brand}</span>
           </a>
           <nav className="links">
             <a href="#services">{t.nav.services}</a>
@@ -162,7 +162,7 @@ export default function HomePage({ t }: { t: Content }) {
 
       <footer className="footer">
         <div className="wrap footer-inner">
-          <span className="en">© {new Date().getFullYear()} AI Consulting – Dorreh Taleghani</span>
+          <span>© {new Date().getFullYear()} {t.brand}</span>
           <span>{t.footerNote}</span>
         </div>
       </footer>

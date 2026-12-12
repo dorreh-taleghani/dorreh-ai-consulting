@@ -12,10 +12,8 @@ type Msg = { role: "user" | "assistant"; content: string };
 
 export async function POST(req: Request) {
   if (!process.env.ANTHROPIC_API_KEY) {
-    return new Response(
-      "چت‌بات هنوز راه‌اندازی نشده است (کلید ANTHROPIC_API_KEY تنظیم نشده). لطفاً از بخش تماس ایمیل بزنید.",
-      { headers: { "Content-Type": "text/plain; charset=utf-8" } }
-    );
+    // The page shows its own message, in its language
+    return new Response("ANTHROPIC_API_KEY is not set", { status: 503 });
   }
 
   let messages: Msg[];
@@ -53,8 +51,7 @@ export async function POST(req: Request) {
       stream.on("end", () => controller.close());
       stream.on("error", (err) => {
         console.error("chat error", err);
-        controller.enqueue(encoder.encode("\n[خطا در دریافت پاسخ. لطفاً دوباره امتحان کنید.]"));
-        controller.close();
+        controller.error(err);
       });
     },
     cancel() {

@@ -17,6 +17,7 @@ const fa = {
   switchLabel: "English",
   switchHref: "/",
   nav: { services: "خدمات", about: "درباره‌ی من", contact: "تماس" },
+  brand: "مشاور هوش مصنوعی – دُرّه طالقانی",
   person: "دُرّه طالقانی",
   location: "ونکوور، بریتیش کلمبیا",
   tagline: "وقت تیمتان را برای کارهای مهم‌تر آزاد کنید.",
@@ -101,6 +102,7 @@ const fa = {
     open: "سؤالی دارید؟",
     close: "بستن گفت‌وگو",
     error: "متأسفم، الان نتوانستم جواب بدهم. لطفاً کمی بعد دوباره امتحان کنید یا از بخش تماس ایمیل بزنید.",
+    notReady: "چت‌بات هنوز راه‌اندازی نشده است. لطفاً از بخش تماس ایمیل بزنید.",
   },
 };
 
@@ -113,6 +115,7 @@ const en: Content = {
   switchLabel: "فارسی",
   switchHref: "/fa",
   nav: { services: "Services", about: "About", contact: "Contact" },
+  brand: "AI Consulting – Dorreh Taleghani",
   person: "Dorreh Taleghani",
   location: "Vancouver, British Columbia",
   tagline: "Free up your team's time for the work that matters.",
@@ -197,6 +200,7 @@ const en: Content = {
     open: "Have a question?",
     close: "Close chat",
     error: "Sorry, I couldn't answer just now. Please try again shortly or email us from the contact section.",
+    notReady: "The chat assistant isn't set up yet. Please email us from the contact section.",
   },
 };
 
