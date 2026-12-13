@@ -109,7 +109,6 @@ p { margin: 0 0 .75em; }
 
 /* About */
 .about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
-.about-name { font-size: 20px; font-weight: 700; color: var(--primary); }
 .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
 .chips li { border: 1.5px solid var(--primary); color: var(--primary); border-radius: 999px; padding: 2px 14px; font-size: 14px; font-weight: 500; }
 .values { border-right: 4px solid var(--accent); }

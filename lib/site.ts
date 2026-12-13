@@ -185,7 +185,7 @@ const en: Content = {
     "The best AI project keeps working after the consultant leaves.",
   ],
   about: {
-    pitch: "I've spent 15 years in software — from development and testing to product management. Now I help small businesses put AI to work in their day-to-day.",
+    pitch: "I'm Dorreh Taleghani. I've spent 15 years in the software industry — from development and software testing to product management. Now, in Vancouver, I help small and mid-sized businesses put AI to work in their day-to-day, simply and securely, so their teams have more time for customers and the work that matters most.",
     positioning: "Most AI consultants either only give strategy or only sell tools. I've built software for 15 years, so I understand the language of business and I know where a solution breaks in practice.",
     facts: ["Software development", "Software quality engineering", "B2B SaaS product management", "English & Persian"],
   },
