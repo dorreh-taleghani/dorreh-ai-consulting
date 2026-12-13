@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site, type Content } from "@/lib/site";
 import ChatWidget from "@/components/ChatWidget";
 
@@ -42,14 +43,25 @@ export default function HomePage({ t }: { t: Content }) {
                 <a href="#services" className="btn btn-ghost">{t.ctaSecondary}</a>
               </div>
             </div>
-            <div className="hero-card tile">
-              <p className="mini-label">{t.heroCard.label}</p>
-              <ul className="flow">
-                {t.heroCard.flow.map((f) => (
-                  <li key={f}><span className="dot" />{f}</li>
-                ))}
-              </ul>
-              <p className="tag-gold">{t.heroCard.tag}</p>
+            <div className="hero-visual">
+              <Image
+                src="/images/clinic-front-desk.jpg"
+                alt={t.heroImageAlt}
+                width={1248}
+                height={832}
+                priority
+                sizes="(max-width: 900px) 100vw, 520px"
+                className="hero-photo"
+              />
+              <div className="hero-card tile">
+                <p className="mini-label">{t.heroCard.label}</p>
+                <ul className="flow">
+                  {t.heroCard.flow.map((f) => (
+                    <li key={f}><span className="dot" />{f}</li>
+                  ))}
+                </ul>
+                <p className="tag-gold">{t.heroCard.tag}</p>
+              </div>
             </div>
           </div>
         </section>
