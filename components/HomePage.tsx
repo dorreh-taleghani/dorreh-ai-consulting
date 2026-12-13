@@ -150,6 +150,7 @@ export default function HomePage({ t }: { t: Content }) {
             </div>
             <div className="contact-actions">
               <a className="btn btn-gold" href={`mailto:${site.email}?subject=${encodeURIComponent(t.emailSubject)}`}>{t.emailCta}</a>
+              <a className="btn btn-ghost-dark" href={site.telegramBot} target="_blank" rel="noreferrer">{t.telegramCta}</a>
               <a className="btn btn-ghost-dark" href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
               <a className="btn btn-ghost-dark" href={site.instagram} target="_blank" rel="noreferrer">Instagram</a>
             </div>

@@ -34,7 +34,7 @@ Values:
 ${values.map((v) => `- ${v.title}: ${v.text}`).join("\n")}
 Key beliefs:
 ${keyMessages.map((m) => `- ${m}`).join("\n")}
-Contact: email ${site.email}, or the Contact section of the website. The first step is a free 30-minute conversation.
+Contact: email ${site.email}, or the Contact section of the website. Visitors can also ask questions on Telegram: ${site.telegramBot}. The first step is a free 30-minute conversation.
 
 ## Rules
 - Keep answers short: 2–5 sentences, plain text, no markdown headings or tables.

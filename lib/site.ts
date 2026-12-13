@@ -9,6 +9,7 @@ export const site = {
   email: "hello@example.com",
   linkedin: "https://www.linkedin.com/",
   instagram: "https://www.instagram.com/",
+  telegramBot: "https://t.me/DorrehAIBot",
 };
 
 const fa = {
@@ -90,6 +91,7 @@ const fa = {
   contactTitle: "یک گفت‌وگوی کوتاه داشته باشیم",
   contactText: "اگر فکر می‌کنید بخشی از کارتان تکراری است، خوشحال می‌شوم ۳۰ دقیقه درباره‌اش حرف بزنیم. بدون تعهد، به فارسی یا انگلیسی.",
   emailCta: "ایمیل بزنید",
+  telegramCta: "سؤال در تلگرام",
   emailSubject: "درخواست مشاوره",
   footerNote: "از داده و حریم خصوصی شما محافظت می‌کنیم.",
   chat: {
@@ -188,6 +190,7 @@ const en: Content = {
   contactTitle: "Let's have a short conversation",
   contactText: "If part of your work feels repetitive, I'd be happy to spend 30 minutes talking about it. No commitment, in English or Persian.",
   emailCta: "Send an email",
+  telegramCta: "Ask on Telegram",
   emailSubject: "Consultation request",
   footerNote: "We protect your data and privacy.",
   chat: {
