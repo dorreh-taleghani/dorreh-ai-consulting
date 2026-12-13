@@ -92,6 +92,8 @@ const fa = {
   contactText: "اگر فکر می‌کنید بخشی از کارتان تکراری است، خوشحال می‌شوم ۳۰ دقیقه درباره‌اش حرف بزنیم. بدون تعهد، به فارسی یا انگلیسی.",
   emailCta: "ایمیل بزنید",
   telegramCta: "سؤال در تلگرام",
+  linkedinLabel: "لینکدین",
+  instagramLabel: "اینستاگرام",
   emailSubject: "درخواست مشاوره",
   footerNote: "از داده و حریم خصوصی شما محافظت می‌کنیم.",
   chat: {
@@ -191,6 +193,8 @@ const en: Content = {
   contactText: "If part of your work feels repetitive, I'd be happy to spend 30 minutes talking about it. No commitment, in English or Persian.",
   emailCta: "Send an email",
   telegramCta: "Ask on Telegram",
+  linkedinLabel: "LinkedIn",
+  instagramLabel: "Instagram",
   emailSubject: "Consultation request",
   footerNote: "We protect your data and privacy.",
   chat: {
