@@ -50,7 +50,7 @@ export default function HomePage({ t }: { t: Content }) {
                 width={1248}
                 height={832}
                 priority
-                sizes="(max-width: 900px) 100vw, 520px"
+                sizes="(max-width: 900px) 100vw, 680px"
                 className="hero-photo"
               />
               <div className="hero-card tile">
