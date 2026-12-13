@@ -113,10 +113,7 @@ export default function HomePage({ t }: { t: Content }) {
           <div className="wrap about">
             <div>
               <h2 className="h2">{t.aboutTitle}</h2>
-              <p className="about-name">
-                {t.person}
-                {fa && <span className="en muted"> · Dorreh Taleghani</span>}
-              </p>
+              <p className="about-name">{t.person}</p>
               <p>{t.about.pitch}</p>
               <p>{t.about.positioning}</p>
               <ul className="chips">
