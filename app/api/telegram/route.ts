@@ -11,7 +11,7 @@ const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const SECRET = process.env.TELEGRAM_WEBHOOK_SECRET;
 
 const TELEGRAM_NOTE = `## Channel
-You are chatting on Telegram, not on the website. When you point to the contact section, give the website link and the email ${site.email}. In Persian replies the website link is ${site.url}/fa#contact (the Persian page); in English replies it is ${site.url}/#contact.`;
+You are chatting on Telegram, not on the website. When you point to the contact section, give the website link and the email ${site.email}. In Persian replies the website link is exactly ${site.url}/fa?from=telegram#contact (the Persian page); in English replies it is exactly ${site.url}/?from=telegram#contact. Copy the link exactly as written.`;
 
 type TgMessage = {
   message_id: number;
