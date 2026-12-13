@@ -12,7 +12,7 @@ import { site, type Content } from "@/lib/site";
 
 export function makeMetadata(t: Content): Metadata {
   return {
-    title: `${site.name} | ${t.tagline}`,
+    title: `${t.lang === "fa" ? t.brand : site.name} | ${t.tagline}`,
     description: t.metaDescription,
     icons: { icon: "/icon.svg" },
     alternates: { languages: { en: "/", fa: "/fa" } },
