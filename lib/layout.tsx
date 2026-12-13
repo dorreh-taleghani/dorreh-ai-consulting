@@ -24,7 +24,7 @@ export function makeMetadata(t: Content): Metadata {
       url: t.lang === "fa" ? "/fa" : "/",
       locale: t.lang === "fa" ? "fa_IR" : "en_CA",
       type: "website",
-      images: [{ url: "/images/clinic-share.jpg", width: 1248, height: 832, alt: t.heroImageAlt }],
+      images: [{ url: "/images/clinic-ai-share.jpg", width: 1248, height: 832, alt: t.heroImageAlt }],
     },
     twitter: { card: "summary_large_image" },
   };

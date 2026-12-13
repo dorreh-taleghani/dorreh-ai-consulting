@@ -45,7 +45,7 @@ export default function HomePage({ t }: { t: Content }) {
             </div>
             <div className="hero-visual">
               <Image
-                src="/images/clinic-front-desk.jpg"
+                src="/images/clinic-ai-hero.jpg"
                 alt={t.heroImageAlt}
                 width={1248}
                 height={832}

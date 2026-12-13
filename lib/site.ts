@@ -28,7 +28,7 @@ const fa = {
   eyebrow: "مشاوره‌ی هوش مصنوعی برای کسب‌وکارهای کوچک",
   ctaPrimary: "درخواست مشاوره",
   ctaSecondary: "ببینید چه کار می‌کنم",
-  heroImageAlt: "پذیرش یک کلینیک دندان‌پزشکی؛ در پس‌زمینه دندان‌پزشک و دستیارش در حال درمان یک بیمار هستند.",
+  heroImageAlt: "پذیرش یک کلینیک دندان‌پزشکی: مشاور هوش مصنوعی با تبلت سیستم نوبت‌دهی را به پذیرش نشان می‌دهد و پذیرش با آرامش با بیمار صحبت می‌کند؛ در پس‌زمینه تیم دندان‌پزشکی مشغول درمان است.",
   heroCard: {
     label: "یک روز در پذیرش کلینیک",
     flow: [
@@ -130,7 +130,7 @@ const en: Content = {
   eyebrow: "AI consulting for small businesses",
   ctaPrimary: "Book a consultation",
   ctaSecondary: "See what I do",
-  heroImageAlt: "The front desk of a dental clinic, with a dentist and an assistant treating a patient in the background.",
+  heroImageAlt: "At a dental clinic front desk, an AI consultant shows the receptionist the appointment system on a tablet while the receptionist talks calmly with a patient; the dental team treats a patient in the background.",
   heroCard: {
     label: "A day at a clinic front desk",
     flow: [
